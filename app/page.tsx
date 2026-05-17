@@ -411,8 +411,20 @@ export default function Home() {
             </div>
 
             <div className="photo-row" data-fade>
-              <div className="photo-placeholder">[event photo]</div>
-              <div className="photo-placeholder">[event photo]</div>
+              <div className="event-photo">
+                <img
+                  src="/events/1.png"
+                  alt="XCast screening event in Kochi, full house"
+                  loading="lazy"
+                />
+              </div>
+              <div className="event-photo">
+                <img
+                  src="/events/2.png"
+                  alt="Fans at the XCast screening event"
+                  loading="lazy"
+                />
+              </div>
             </div>
           </div>
         </section>
