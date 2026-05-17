@@ -233,9 +233,15 @@ svg {
   overflow: hidden;
   background-color: var(--paper);
   background-image: linear-gradient(
+      to top,
+      rgba(10, 10, 10, 0.55) 0%,
+      rgba(10, 10, 10, 0.2) 35%,
+      rgba(10, 10, 10, 0) 60%
+    ),
+    linear-gradient(
       105deg,
-      rgba(10, 10, 10, 0.62) 0%,
-      rgba(10, 10, 10, 0.38) 45%,
+      rgba(10, 10, 10, 0.65) 0%,
+      rgba(10, 10, 10, 0.4) 45%,
       rgba(10, 10, 10, 0.12) 80%,
       rgba(10, 10, 10, 0) 100%
     ),
@@ -380,11 +386,12 @@ svg {
   flex: 0 0 auto;
 }
 .hero-secondary {
-  font-size: 14px;
-  font-weight: 700;
+  font-size: 15px;
+  font-weight: 800;
   color: var(--paper);
-  letter-spacing: 0.04em;
-  text-shadow: 0 1px 8px rgba(0, 0, 0, 0.55);
+  letter-spacing: 0.06em;
+  text-shadow: 0 2px 12px rgba(0, 0, 0, 0.75),
+    0 1px 3px rgba(0, 0, 0, 0.7);
 }
 .hero-secondary:hover {
   color: var(--yellow);
@@ -911,7 +918,7 @@ svg {
   }
 
   .container {
-    padding: 0 18px;
+    padding: 0 28px;
   }
 
   /* hero */
@@ -920,7 +927,7 @@ svg {
     background-position: 70% center;
   }
   .hero-top {
-    padding-top: 20px;
+    padding-top: 40px;
   }
   .hero-wordmark {
     font-size: 18px;
@@ -928,37 +935,43 @@ svg {
   .hero-tagline {
     font-size: 10px;
     letter-spacing: 0.22em;
+    margin-top: 10px;
   }
   .hero-center {
-    padding: 36px 0 32px;
-  }
-  .hero-stack {
-    font-size: clamp(56px, 17vw, 96px);
-    line-height: 0.9;
-  }
-  .hero-bottom {
-    margin-top: 32px;
-    flex-direction: column;
-    align-items: stretch;
+    padding: 72px 0 64px;
     gap: 20px;
   }
+  .hero-stack {
+    font-size: clamp(54px, 15vw, 88px);
+    line-height: 0.98;
+  }
+  .hero-stack .row {
+    margin-bottom: 6px;
+  }
+  .hero-bottom {
+    margin-top: 56px;
+    flex-direction: column;
+    align-items: stretch;
+    gap: 32px;
+  }
   .hero-bottom .hero-meta {
-    gap: 8px;
+    gap: 12px;
   }
   .hero-bottom .hero-cta {
     margin-left: 0;
     width: 100%;
     flex-direction: column;
     align-items: stretch;
-    gap: 14px;
+    gap: 20px;
   }
   .hero-chip {
-    padding: 9px 13px;
+    padding: 11px 15px;
     font-size: 10.5px;
     letter-spacing: 0.18em;
   }
   .hero-secondary {
     text-align: center;
+    padding-bottom: 4px;
   }
 
   /* buttons: full-width tap targets on small screens */
